@@ -1,0 +1,83 @@
+.panel {
+  padding: 1.25rem;
+  background: var(--surface);
+  border: 3px solid var(--silver);
+  border-radius: var(--radius);
+  box-shadow: var(--raised);
+}
+.deck { background: var(--metal); text-align: center; }
+.led { font-family: "Share Tech Mono", monospace; }
+.led::before {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: .5rem;
+  border-radius: 50%;
+  background: var(--neon);
+  box-shadow: 0 0 10px var(--neon);
+}
+.display {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .7rem;
+  padding: 1rem;
+  border-radius: var(--radius);
+  background: linear-gradient(160deg, #3a3d4a, #14151b 45%);
+  box-shadow: var(--sunken);
+  color: var(--neon);
+  font-family: "Share Tech Mono", monospace;
+}
+.display input { flex: 1 1 200px; background: #0d1a1f; color: var(--neon); border-color: var(--violet); }
+.btn {
+  display: inline-block;
+  padding: .5rem 1rem;
+  color: var(--text);
+  background: var(--metal);
+  border: 1px solid #6d7280;
+  border-radius: 10px;
+  box-shadow: var(--raised);
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform .1s, box-shadow .1s, filter .2s;
+}
+.btn:hover { filter: brightness(1.08); }
+.btn:active { transform: translateY(4px); box-shadow: var(--sunken); }
+.btn-accent { background: linear-gradient(#e7b7c2, var(--rose)); color: var(--graphite); }
+.btn[aria-selected="true"], .btn[aria-pressed="true"] { box-shadow: var(--sunken), 0 0 8px var(--neon); }
+
+/* Movie card: a disc case with a plastic spine */
+.card {
+  position: relative;
+  padding: .6rem .6rem .6rem .9rem;
+  background: var(--surface);
+  border-left: 8px solid var(--violet);
+  border-radius: 6px var(--radius) var(--radius) 6px;
+  box-shadow: var(--raised);
+  cursor: pointer;
+  animation: appear .35s both;
+  transition: transform .2s;
+}
+.card:hover { transform: translateY(-4px); }
+.card img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 6px; }
+.card h3 { font-size: .8rem; margin: .6rem 0 .2rem; }
+.card p { margin: 0 0 .5rem; font: .85rem "Share Tech Mono", monospace; }
+.skeleton { min-height: 280px; border-radius: var(--radius); background: linear-gradient(100deg, #8883 30%, #fff8 50%, #8883 70%) 0 / 200% 100%; animation: shimmer 1.2s linear infinite; }
+.state { grid-column: 1 / -1; text-align: center; font-family: "Share Tech Mono", monospace; }
+.stats div { padding: .8rem; border-radius: 8px; background: #14151b; color: var(--neon); box-shadow: var(--sunken); text-align: center; }
+.stats dd { margin: 0; font: 2rem "Share Tech Mono", monospace; }
+
+.modal { width: min(760px, 100% - 1.5rem); max-height: 90vh; padding: 1.25rem; color: var(--text); background: var(--surface); border: 6px solid var(--silver); border-radius: var(--radius); }
+.modal[open] { animation: appear .25s; }
+.modal::backdrop { background: #0d0e12c7; }
+.close { float: right; }
+.form-error { margin: 0; color: #b3263e; font-weight: 700; }
+[data-theme="dark"] .form-error { color: #ff9aad; }
+.toast { position: fixed; bottom: 1rem; left: 50%; translate: -50% 0; padding: .7rem 1.2rem; border-radius: 8px; background: #14151b; color: var(--neon); font-family: "Share Tech Mono", monospace; opacity: 0; pointer-events: none; transition: opacity .3s; }
+.toast.show { opacity: 1; }
+.scroll-top { position: fixed; right: 1rem; bottom: 4rem; }
+@keyframes appear { from { opacity: 0; transform: translateY(12px); } }
+@keyframes shimmer { to { background-position: -200% 0; } }
