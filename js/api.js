@@ -1,6 +1,6 @@
 // All communication with TMDB goes through our Cloudflare Worker.
 // The secret token is stored in the Worker, never in this file.
-const BASE_URL = 'https://moovis.raminazununova0.workers.dev/';
+const BASE_URL = 'https://moovis.raminazununova0.workers.dev';
 const IMAGE_URL = 'https://image.tmdb.org/t/p/';
 const PLACEHOLDER = 'assets/placeholder.jpeg';
 let genreCache = null;
