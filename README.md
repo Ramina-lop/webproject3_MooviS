@@ -2,6 +2,12 @@
 
 Учебный веб-проект по дисциплине **Web Programming**. Интерактивная платформа для поиска фильмов и сериалов через **TMDB API** (через безопасный **Cloudflare Worker**) и ведения собственной цифровой киномедиатеки в браузере.
 
+## Ссылки на проект и макеты
+
+- **Живая демо-версия (GitHub Pages):** https://ramina-lop.github.io/webproject3_MooviS/
+- **Макет интерфейса (Figma):** https://www.figma.com/design/SUGu5f9cwP6vmjg6Qm0Vnc/Untitled?node-id=0-1&t=K8nJnCzL4vqQHhdE-1
+- **Презентация / материалы (Canva):** https://canva.link/pv1jc0duywvv8p1
+
 ## Проблема и идея
 
 Зрители часто ищут фильмы на одном сайте, сохраняют названия в заметках, а отзывы пишут в третьем месте. **Movie Search** объединяет поиск, подробную информацию, закладки, тематические коллекции и рецензии в одном интерфейсе в стиле **Skeuomorphism + Retro Technology + Y2K**.
